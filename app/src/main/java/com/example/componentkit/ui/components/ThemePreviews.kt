@@ -38,14 +38,14 @@ private fun KitTextFieldPreview() {
         Surface {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 KitTextField(
-                    value = "Jerick",
+                    value = "Jerick Salvador",
                     onValueChange = {},
-                    label = "Jerick Salvador"
+                    label = "Author"
                 )
                 KitTextField(
                     value = "HEHE",
                     onValueChange = {},
-                    label = "Jerick Salvador",
+                    label = "Title",
                     errorMessage = "Maximum 20 characters"
                 )
             }
